@@ -1,1 +1,0 @@
-The project is using [Ionic Native Google Maps](https://github.com/ionic-team/ionic-native-google-maps/blob/master/documents/README.md) to handle the map rendering.
